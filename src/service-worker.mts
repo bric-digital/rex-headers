@@ -106,7 +106,7 @@ class REXHeadersModule extends REXServiceWorkerModule {
 
             rexCorePlugin.handleMessage({
               messageType: 'getIdentifier'
-            }, this, (identifier) => {
+            }, null, (identifier) => {
               if (this.debug) {
                 console.log(`[rex-requests] Fetched identifier:`)
                 console.log(identifier)
