@@ -1,6 +1,6 @@
 {
   "name": "@bric/rex-headers",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "REX module for manipulating headers.",
   "keywords": [
     "extension",
@@ -30,12 +30,16 @@
     "test:headed": "playwright test --headed",
     "test:ui": "playwright test --ui",
     "test:unit": "playwright test specs/",
-    "server": "node tests/scripts/run-server.js"
+    "server": "node tests/scripts/run-server.js",
+    "release:tag": "node scripts/tag-release.mjs"
   },
   "dependencies": {
-    "@bric/rex-core": "github:bric-digital/rex-core",
+    "@bric/rex-core": "github:bric-digital/rex-core#v0.1.0",
     "chrome-types": "^0.1.425",
     "express": "^5.2.1",
     "multer": "^2.1.1"
+  },
+  "devDependencies": {
+    "@types/check-types": "^11.2.2"
   }
 }
